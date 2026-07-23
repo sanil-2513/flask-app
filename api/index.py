@@ -6,23 +6,21 @@ app = Flask(__name__)
 def home():
     return """
     <h1>Flask App</h1>
-    <p>Main Flask Application</p>
-    <p>Branch: Leader Branch</p>
+    <p>Welcome to our Flask Team Project</p>
     """
 
 @app.route("/leader")
 def leader():
     return """
-    <h2>Updated by Team Leader</h2>
-    <p>This page belongs to the leader branch.</p>
+    <h2>Leader Branch</h2>
+    <p>Updated by Team Leader</p>
     """
 
 @app.route("/member")
 def member():
     return """
-    <h2>Member Branch Placeholder</h2>
-    <p>This route will be updated by the team member.</p>
+    <h2>Member Branch</h2>
+    <p>Updated by Team Member</p>
     """
 
-# Required for Vercel
-app = app
+# Vercel requires a top-level app variable
